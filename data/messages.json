@@ -1,0 +1,102 @@
+{
+  "af9d3782-9af5-49cd-af91-649db12e411e": [
+    {
+      "id": "f21a0699-07ba-450b-8eaf-c97fcc884973",
+      "role": "user",
+      "text": "hello",
+      "timestamp": 1764094407527,
+      "metadata": {}
+    },
+    {
+      "id": "ae6fba07-3c9b-4bb3-b7ef-166ae4379952",
+      "role": "assistant",
+      "text": "I understood your message: \"hello\". Please provide more details.",
+      "timestamp": 1764094407533,
+      "metadata": {
+        "escalate": false
+      }
+    },
+    {
+      "id": "fcf0cdcb-df43-4e5c-a70e-f8aed6435a63",
+      "role": "user",
+      "text": "what are your products?",
+      "timestamp": 1764094428018,
+      "metadata": {}
+    },
+    {
+      "id": "30c2ce82-908b-4100-8948-8e789e9db053",
+      "role": "assistant",
+      "text": "I understood your message: \"what are your products?\". Please provide more details.",
+      "timestamp": 1764094428025,
+      "metadata": {
+        "escalate": false
+      }
+    },
+    {
+      "id": "b6319192-732a-494e-9120-661d91bff457",
+      "role": "user",
+      "text": "our system works on ai solutions",
+      "timestamp": 1764094457206,
+      "metadata": {}
+    },
+    {
+      "id": "2211f49a-37c2-47f8-894b-02b7d98307ec",
+      "role": "assistant",
+      "text": "I understood your message: \"our system works on ai solutions\". Please provide more details.",
+      "timestamp": 1764094457212,
+      "metadata": {
+        "escalate": false
+      }
+    },
+    {
+      "id": "1a131c75-1bfc-482c-8538-c4caa452528c",
+      "role": "user",
+      "text": "what does our system works on?",
+      "timestamp": 1764094470494,
+      "metadata": {}
+    },
+    {
+      "id": "8d83e388-3080-4324-bcd7-2c64cbbf23b6",
+      "role": "assistant",
+      "text": "I understood your message: \"what does our system works on?\". Please provide more details.",
+      "timestamp": 1764094470501,
+      "metadata": {
+        "escalate": false
+      }
+    },
+    {
+      "id": "58923779-4053-4fb9-a1c3-33f007cf6b5c",
+      "role": "user",
+      "text": "qwerty",
+      "timestamp": 1764094668979,
+      "metadata": {}
+    },
+    {
+      "id": "af4cfd99-c46f-41f4-830d-230e9e912be1",
+      "role": "assistant",
+      "text": "I understood your message: \"qwerty\". Please provide more details.",
+      "timestamp": 1764094668990,
+      "metadata": {
+        "escalate": false
+      }
+    }
+  ],
+  "ee61d707-b346-4f3a-b9d5-3171931dc7a6": [
+    {
+      "id": "fb79c449-14e8-445a-9f73-8c7706d7ac6e",
+      "role": "user",
+      "text": "hiil",
+      "timestamp": 1764096557465,
+      "metadata": {}
+    },
+    {
+      "id": "f2549b50-10c8-4fe4-aa49-7a351300ec73",
+      "role": "assistant",
+      "text": "I understood your message: \"hiil\". Please provide more details.",
+      "timestamp": 1764096557468,
+      "metadata": {
+        "escalate": false
+      }
+    }
+  ]
+}
